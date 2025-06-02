@@ -9,7 +9,7 @@
 |:---:|:---:|:---:|:---:|
 |image|BoardGamePhotoImage|自身の画像オブジェクト||
 |image_display_size|Coordinate|画像のサイズ|変更不可|
-|coordinate|Coordinate \| None|ボード上の自身の座標|ボード上にないとき、Noneを持つ。変更不可|
+|coordinate|Coordinate \| None|ボード上の自身の座標|ボード上にないとき、Noneを持つ。  変更不可|
 |x|int|ボード上の自身のx座標|ボード上にないとき、エラーを返す。変更不可|
 |y|int|ボード上の自信のy座標|ボード上にないとき、エラーを返す。変更不可|
 
