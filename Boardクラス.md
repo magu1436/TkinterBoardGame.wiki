@@ -9,11 +9,11 @@
 |:--|:--|:--|:--|
 |`board_size`|`Coordinate`|ボードのマスの数。オセロなら `(8, 8)`|代入不可|
 |`board_display_size`|`Coordinate`|画面上におけるボードの大きさ。 `tkinter` の大きさに準拠する。|代入不可|
-|`board`|`BoardState2D[Piece\|None]`|ボード上の駒の配置状況を表す `BoardState2D` オブジェクト。 `None` はなにも配置されていないことを表す。|代入不可|
-|`tiles`|`BoardState2D[Tile\|None]`|ボード上のタイルの配置状況を表す `BoardState2D` オブジェクト。 `None` はなにも配置されていないことを表す。|代入不可|
+|`pieces`|`BoardState2D[Piece\|None]`|ボード上の駒の配置状況を表す `BoardState2D` オブジェクト。 `None` はなにも配置されていないことを表す。一度に全ての駒の配置状況を取得したい場合に使用。|代入不可|
+|`tiles`|`BoardState2D[Tile\|None]`|ボード上のタイルの配置状況を表す `BoardState2D` オブジェクト。 `None` はなにも配置されていないことを表す。一度に全てのタイルの配置状況を取得したい場合に使用。|代入不可|
 |`board_canvas`|`tkinter.Canvas`|ボードや駒、タイルの画像が描画されたキャンバス|代入不可|
 
-`board` や `tiles` から駒やタイルの配置状況を参照することは可能だが、基本的には後述する `get()` や `get_tile()` メソッドを使用することが望ましい。
+`pieces` や `tiles` から駒やタイルの配置状況を参照することは可能ですが、基本的には後述する `get()` や `get_tile()` メソッドを使用することが望ましいです。
 
 その他、 `tkinter.Frame` オブジェクトが持つ全ての属性を持ちます。
 
