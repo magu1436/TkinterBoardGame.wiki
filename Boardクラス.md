@@ -9,13 +9,13 @@
 |:--|:--|:--|:--|
 |`board_size`|`Coordinate`|ボードのマスの数。オセロなら `(8, 8)`|代入不可|
 |`board_display_size`|`Coordinate`|画面上におけるボードの大きさ。 `tkinter` の大きさに準拠する。|代入不可|
-|`board`|`list[list[Piece\|None]]`|ボード上の駒の配置状況を表す二次元リスト。 `None` はなにも配置されていないことを表す。|代入不可|
-|`tiles`|`list[list[Tile\|None]]`|ボード上のタイルの配置状況を表す二次元リスト。 `None` は配置されていないことを表す。|代入不可|
+|`board`|`BoardState2D[Piece\|None]`|ボード上の駒の配置状況を表す `BoardState2D` オブジェクト。 `None` はなにも配置されていないことを表す。|代入不可|
+|`tiles`|`BoardState2D[Tile\|None]`|ボード上のタイルの配置状況を表す `BoardState2D` オブジェクト。 `None` はなにも配置されていないことを表す。|代入不可|
 |`board_canvas`|`tkinter.Canvas`|ボードや駒、タイルの画像が描画されたキャンバス|代入不可|
 
 `board` や `tiles` から駒やタイルの配置状況を参照することは可能だが、基本的には後述する `get()` や `get_tile()` メソッドを使用することが望ましい。
 
-その他、 `tkinter.Frame` オブジェクトが持つ全ての属性を持つ。
+その他、 `tkinter.Frame` オブジェクトが持つ全ての属性を持ちます。
 
 # コンストラクタ
 コンストラクタでは、以下の引数を受け取れます。
